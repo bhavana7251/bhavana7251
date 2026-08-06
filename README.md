@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-🔭 Currently working on: Cool coding projects<br>🤝 Looking to collaborate on: Open Source<br>💡 Looking for help with: System Design & DSA<br>🌱 Currently learning: Full Stack Development<br>💬 Ask me about: Web Dev & Tech<br>⚡ Fun fact: I turn ☕ into code😊pronounce : she/her 
+🔭 Currently working on: Cool coding projects<br>🤝 Looking to collaborate on: Open Source<br>💡 Looking for help with: System Design & DSA<br>🌱 Currently learning: Full Stack Development<br>💬 Ask me about: Web Dev & Tech<br>⚡ Fun fact: I turn ☕ into code <br>😊pronounce : she/her 
 
 
 ## 🌐 Socials:
